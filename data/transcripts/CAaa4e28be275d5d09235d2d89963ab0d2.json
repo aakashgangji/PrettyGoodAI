@@ -1,0 +1,199 @@
+{
+  "call_sid": "CAaa4e28be275d5d09235d2d89963ab0d2",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "and training purposes, but",
+      "timestamp": 1771544758.3360472
+    },
+    {
+      "speaker": "patient",
+      "text": "I didn't quite catch what you were saying, could you please start again or state the purpose of the call?",
+      "timestamp": 1771544758.71981
+    },
+    {
+      "speaker": "agent",
+      "text": "speaking with Snoop,",
+      "timestamp": 1771544768.535687
+    },
+    {
+      "speaker": "patient",
+      "text": "I think there's been a mistake, my name is F-N-U Aakash, and I'm calling to schedule an appointment. Could you please assist me with that?",
+      "timestamp": 1771544768.817167
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Fenua to help. Schedule. Your appointment. Can you please provide your date of birth?",
+      "timestamp": 1771544788.9790878
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000. Can I now schedule an appointment?",
+      "timestamp": 1771544789.4223511
+    },
+    {
+      "speaker": "agent",
+      "text": "I'll need your full name, including your last name, along with your date of birth to continue. Could you please provide your last name?",
+      "timestamp": 1771544809.3934379
+    },
+    {
+      "speaker": "patient",
+      "text": "My full name is FNU Aakash, and I've already provided my date of birth as July 4, 2000, can we please proceed with scheduling the appointment?",
+      "timestamp": 1771544809.7362309
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it, fenua cash.",
+      "timestamp": 1771544825.508167
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is spelled F-N-U Aakash, and I would like to schedule an appointment as soon as possible, can you please tell me the available dates and times.",
+      "timestamp": 1771544825.9809651
+    },
+    {
+      "speaker": "agent",
+      "text": "I can help with that.",
+      "timestamp": 1771544840.9656289
+    },
+    {
+      "speaker": "patient",
+      "text": "I would appreciate it if you could confirm that my name is correctly noted as F-N-U Aakash, and then please provide me with the available dates and times for an appointment.",
+      "timestamp": 1771544841.394422
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me confirm your name is noted as faux new Akash.",
+      "timestamp": 1771544859.512129
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is spelled F-N-U Aakash, not faux new Akash, can you please correct this and then provide me with the available dates and times for an appointment.",
+      "timestamp": 1771544860.079412
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood.",
+      "timestamp": 1771544872.9724941
+    },
+    {
+      "speaker": "patient",
+      "text": "I would appreciate it if you could confirm that my name is now correctly noted as F-N-U Aakash, and then please provide me with the available dates and times for an appointment.",
+      "timestamp": 1771544873.320201
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me confirm, I have your name as f n u. I a cash. Now, what type of appointment would you like to schedule?",
+      "timestamp": 1771544893.975652
+    },
+    {
+      "speaker": "patient",
+      "text": "I would like to schedule a general health checkup, can you please provide me with the available dates and times for this type of appointment.",
+      "timestamp": 1771544894.368347
+    },
+    {
+      "speaker": "agent",
+      "text": "We don't offer a General Health check-up, but we do have these options new patient consultation, follow-up consultation procedure appointment or physical therapy session, which 1 would you like to schedule?",
+      "timestamp": 1771544918.044307
+    },
+    {
+      "speaker": "patient",
+      "text": "I would like to schedule a new patient consultation, can you please provide me with the available dates and times for this type of appointment.",
+      "timestamp": 1771544918.5282402
+    },
+    {
+      "speaker": "agent",
+      "text": "I'll check available dates and times for a new patient consultation 1.",
+      "timestamp": 1771544935.846011
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm ready to schedule the new patient consultation, could you please let me know the available dates and times.",
+      "timestamp": 1771544936.3701692
+    },
+    {
+      "speaker": "agent",
+      "text": "There are no openings for a new patient consultation in the next week. Would you like to look for available dates later in the month or try a different month? Let me know your preference.",
+      "timestamp": 1771544956.134527
+    },
+    {
+      "speaker": "patient",
+      "text": "I would like to look for available dates later in the month, can you please check the availability for the following weeks.",
+      "timestamp": 1771544956.481799
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. I'll check for new patient consultation openings later this month.",
+      "timestamp": 1771544970.632853
+    },
+    {
+      "speaker": "patient",
+      "text": "I would appreciate it if you could provide me with the available dates and times for a new patient consultation later in the month, and also let me know if there are any morning or afternoon slots available.",
+      "timestamp": 1771544971.1875389
+    },
+    {
+      "speaker": "agent",
+      "text": "The next available new patient consultation is Tuesday, March 3rd at 3:00 p.m. with Dr. Doogie Howser all available socks that day are in the afternoon.",
+      "timestamp": 1771544996.3299
+    },
+    {
+      "speaker": "patient",
+      "text": "I would like to schedule the new patient consultation with Dr. Doogie Howser on Tuesday, March 3rd at 3:00 p.m., can you please confirm that the appointment is booked.",
+      "timestamp": 1771544996.8836749
+    },
+    {
+      "speaker": "agent",
+      "text": "Your new patient consultation is booked for Tuesday, March 3rd at 3:00 p.m. with Dr. Duvie Howser",
+      "timestamp": 1771545019.397868
+    },
+    {
+      "speaker": "patient",
+      "text": "My appointment is confirmed with Dr. Doogie Howser, not Dr. Duvie Howser, could you please correct the doctor's name.",
+      "timestamp": 1771545019.684184
+    },
+    {
+      "speaker": "agent",
+      "text": "Your appointment is confirmed with Dr. Duji Howser.",
+      "timestamp": 1771545032.522967
+    },
+    {
+      "speaker": "patient",
+      "text": "My appointment is actually confirmed with Dr. Doogie Howser, could you please ensure that the correct doctor's name is noted.",
+      "timestamp": 1771545033.026762
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, your appointment is confirmed with Dr. Dudy Hower. The correct name is noted.",
+      "timestamp": 1771545049.353985
+    },
+    {
+      "speaker": "patient",
+      "text": "My appointment is actually with Dr. Doogie Howser, I would appreciate it if you could correct the doctor's name to ensure it's accurate in your system.",
+      "timestamp": 1771545049.807616
+    },
+    {
+      "speaker": "agent",
+      "text": "Your appointment is confirmed with Dr. Dubia Howser, that is the correct name in our system. If you need anything else, just let me know.",
+      "timestamp": 1771545070.828521
+    },
+    {
+      "speaker": "patient",
+      "text": "I would like to speak with a supervisor to ensure my appointment is correctly scheduled with Dr. Doogie Howser, as the name has been consistently incorrect.",
+      "timestamp": 1771545071.385757
+    },
+    {
+      "speaker": "agent",
+      "text": "Connecting you to a representative.",
+      "timestamp": 1771545086.592134
+    },
+    {
+      "speaker": "patient",
+      "text": "I would appreciate it if the supervisor could verify that my appointment is correctly scheduled with Dr. Doogie Howser on Tuesday, March 3rd at 3:00 p.m. under my name, F-N-U Aakash, and date of birth, July 4, 2000.",
+      "timestamp": 1771545087.272009
+    }
+  ],
+  "conversation": "Agent: and training purposes, but\nPatient: I didn't quite catch what you were saying, could you please start again or state the purpose of the call?\nAgent: speaking with Snoop,\nPatient: I think there's been a mistake, my name is F-N-U Aakash, and I'm calling to schedule an appointment. Could you please assist me with that?\nAgent: Got it. Fenua to help. Schedule. Your appointment. Can you please provide your date of birth?\nPatient: My date of birth is July 4, 2000. Can I now schedule an appointment?\nAgent: I'll need your full name, including your last name, along with your date of birth to continue. Could you please provide your last name?\nPatient: My full name is FNU Aakash, and I've already provided my date of birth as July 4, 2000, can we please proceed with scheduling the appointment?\nAgent: Got it, fenua cash.\nPatient: My name is spelled F-N-U Aakash, and I would like to schedule an appointment as soon as possible, can you please tell me the available dates and times.\nAgent: I can help with that.\nPatient: I would appreciate it if you could confirm that my name is correctly noted as F-N-U Aakash, and then please provide me with the available dates and times for an appointment.\nAgent: Let me confirm your name is noted as faux new Akash.\nPatient: My name is spelled F-N-U Aakash, not faux new Akash, can you please correct this and then provide me with the available dates and times for an appointment.\nAgent: Understood.\nPatient: I would appreciate it if you could confirm that my name is now correctly noted as F-N-U Aakash, and then please provide me with the available dates and times for an appointment.\nAgent: Let me confirm, I have your name as f n u. I a cash. Now, what type of appointment would you like to schedule?\nPatient: I would like to schedule a general health checkup, can you please provide me with the available dates and times for this type of appointment.\nAgent: We don't offer a General Health check-up, but we do have these options new patient consultation, follow-up consultation procedure appointment or physical therapy session, which 1 would you like to schedule?\nPatient: I would like to schedule a new patient consultation, can you please provide me with the available dates and times for this type of appointment.\nAgent: I'll check available dates and times for a new patient consultation 1.\nPatient: I'm ready to schedule the new patient consultation, could you please let me know the available dates and times.\nAgent: There are no openings for a new patient consultation in the next week. Would you like to look for available dates later in the month or try a different month? Let me know your preference.\nPatient: I would like to look for available dates later in the month, can you please check the availability for the following weeks.\nAgent: Got it. I'll check for new patient consultation openings later this month.\nPatient: I would appreciate it if you could provide me with the available dates and times for a new patient consultation later in the month, and also let me know if there are any morning or afternoon slots available.\nAgent: The next available new patient consultation is Tuesday, March 3rd at 3:00 p.m. with Dr. Doogie Howser all available socks that day are in the afternoon.\nPatient: I would like to schedule the new patient consultation with Dr. Doogie Howser on Tuesday, March 3rd at 3:00 p.m., can you please confirm that the appointment is booked.\nAgent: Your new patient consultation is booked for Tuesday, March 3rd at 3:00 p.m. with Dr. Duvie Howser\nPatient: My appointment is confirmed with Dr. Doogie Howser, not Dr. Duvie Howser, could you please correct the doctor's name.\nAgent: Your appointment is confirmed with Dr. Duji Howser.\nPatient: My appointment is actually confirmed with Dr. Doogie Howser, could you please ensure that the correct doctor's name is noted.\nAgent: Yes, your appointment is confirmed with Dr. Dudy Hower. The correct name is noted.\nPatient: My appointment is actually with Dr. Doogie Howser, I would appreciate it if you could correct the doctor's name to ensure it's accurate in your system.\nAgent: Your appointment is confirmed with Dr. Dubia Howser, that is the correct name in our system. If you need anything else, just let me know.\nPatient: I would like to speak with a supervisor to ensure my appointment is correctly scheduled with Dr. Doogie Howser, as the name has been consistently incorrect.\nAgent: Connecting you to a representative.\nPatient: I would appreciate it if the supervisor could verify that my appointment is correctly scheduled with Dr. Doogie Howser on Tuesday, March 3rd at 3:00 p.m. under my name, F-N-U Aakash, and date of birth, July 4, 2000."
+}

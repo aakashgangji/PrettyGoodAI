@@ -1,0 +1,39 @@
+{
+  "call_sid": "CA16eb615bdf33b6199de40bc11efb3de1",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "and training purposes, but",
+      "timestamp": 1771543978.2316108
+    },
+    {
+      "speaker": "patient",
+      "text": "I didn't quite catch what you were saying, could you please start again or state the purpose of the call?",
+      "timestamp": 1771543978.765506
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, you've reached Pivot Point Orthopedics.",
+      "timestamp": 1771543992.111406
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm calling to schedule an appointment, could you please let me know what availability you have?",
+      "timestamp": 1771543992.331357
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Can I get your date of birth to verify your identity before we schedule your appointment?",
+      "timestamp": 1771544005.569468
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771544005.82733
+    }
+  ],
+  "conversation": "Agent: and training purposes, but\nPatient: I didn't quite catch what you were saying, could you please start again or state the purpose of the call?\nAgent: Yes, you've reached Pivot Point Orthopedics.\nPatient: I'm calling to schedule an appointment, could you please let me know what availability you have?\nAgent: Got it. Can I get your date of birth to verify your identity before we schedule your appointment?\nPatient: My date of birth is July 4, 2000."
+}

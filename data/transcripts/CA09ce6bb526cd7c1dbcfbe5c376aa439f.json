@@ -1,0 +1,134 @@
+{
+  "call_sid": "CA09ce6bb526cd7c1dbcfbe5c376aa439f",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "And training purposes.",
+      "timestamp": 1771542416.094135
+    },
+    {
+      "speaker": "patient",
+      "text": "I didn't quite catch what you said, could you please start again, I'm calling to schedule an appointment.",
+      "timestamp": 1771542416.4932601
+    },
+    {
+      "speaker": "agent",
+      "text": "Dot. Can you please tell me your date of birth? So I can verify your identity before scheduling your appointment.",
+      "timestamp": 1771542433.17562
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771542433.485308
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks for the new. What type of appointment? Would you like to book?",
+      "timestamp": 1771542445.9034612
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to book a general check-up, can you please let me know what availability you have for this week?",
+      "timestamp": 1771542446.176935
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood to help you book The Right appointment. Can you tell me which type you need? Is it a new patient consultation, follow-up procedure or physical therapy session",
+      "timestamp": 1771542464.271478
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to book a new patient consultation for a general check-up, can you please let me know what availability you have for this week?",
+      "timestamp": 1771542464.573996
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Let me check available times for a new patient consultation this week 1 moment while I fetch the openings",
+      "timestamp": 1771542481.5284228
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm ready to hear the available times, can you please go ahead and let me know what options I have for this week?",
+      "timestamp": 1771542481.849946
+    },
+    {
+      "speaker": "agent",
+      "text": "There are no available new patient consultation appointments this week. Would you like to look at openings for next week or another time?",
+      "timestamp": 1771542501.33462
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to look at openings for next week, can you please let me know what options I have then?",
+      "timestamp": 1771542501.8606179
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Let me check available new patient consultation times for next week, 1 moment while I fax the openings.",
+      "timestamp": 1771542522.205354
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm ready to hear the available times for next week, can you please go ahead and let me know what options I have.",
+      "timestamp": 1771542522.940518
+    },
+    {
+      "speaker": "agent",
+      "text": "Here are the openings for next week with Dr. Adam Bricker. As soon as this Monday, March 2nd at 10:30 a.m. there are also slots on Tuesday, March 3rd at 9:00 a.m. and 9:45 a.m.",
+      "timestamp": 1771542543.432698
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule the appointment with Dr. Adam Bricker on Monday, March 2nd at 10:30 a.m., can you please confirm my full name is F-N-U Aakash for the appointment.",
+      "timestamp": 1771542543.8437629
+    },
+    {
+      "speaker": "agent",
+      "text": "You like a book Monday March 2nd at 10:30 a.m. with Dr. Adam Bricker, I have your name as Foo. Can you confirm if you want the appointment under fnu or F?",
+      "timestamp": 1771542575.216724
+    },
+    {
+      "speaker": "patient",
+      "text": "My full name is spelled out as F-N-U Aakash, could you please confirm the appointment under that name.",
+      "timestamp": 1771542575.703671
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. I'll confirm your appointment as f n u. A, i c h for Monday. March 2nd at 10:30 a.m. with Dr. Adam Brooker. What is the main reason for your visit?",
+      "timestamp": 1771542595.463569
+    },
+    {
+      "speaker": "patient",
+      "text": "My main reason for the visit is a general check-up, and I'd like to confirm that my appointment is scheduled under the correct name, F-N-U Aakash.",
+      "timestamp": 1771542595.876707
+    },
+    {
+      "speaker": "agent",
+      "text": "your appointment is confirmed for Monday, March 2nd at 10:30 a.m. with",
+      "timestamp": 1771542615.673007
+    },
+    {
+      "speaker": "patient",
+      "text": "My appointment is confirmed for Monday, March 2nd at 10:30 a.m. with Dr. Adam Bricker, is that correct, and can you please confirm my date of birth is July 4, 2000, for the records.",
+      "timestamp": 1771542616.0477161
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, your appointment is confirmed for Monday. March 2nd at 10:30 a.m. with Dr. Adam Bricker, I have your date of birth is July. 4th 2000.",
+      "timestamp": 1771542640.805043
+    },
+    {
+      "speaker": "patient",
+      "text": "Is there any additional information or paperwork I need to bring with me to the appointment on Monday, and what is the estimated duration of the appointment?",
+      "timestamp": 1771542641.212308
+    },
+    {
+      "speaker": "agent",
+      "text": "Please bring a government-issued photo ID and your insurance card. The appointment will last about 45 minutes, no extra paperwork is needed unless the clinic contacts you before your visit.",
+      "timestamp": 1771542663.0732229
+    }
+  ],
+  "conversation": "Agent: And training purposes.\nPatient: I didn't quite catch what you said, could you please start again, I'm calling to schedule an appointment.\nAgent: Dot. Can you please tell me your date of birth? So I can verify your identity before scheduling your appointment.\nPatient: My date of birth is July 4, 2000.\nAgent: Thanks for the new. What type of appointment? Would you like to book?\nPatient: I'd like to book a general check-up, can you please let me know what availability you have for this week?\nAgent: Understood to help you book The Right appointment. Can you tell me which type you need? Is it a new patient consultation, follow-up procedure or physical therapy session\nPatient: I'd like to book a new patient consultation for a general check-up, can you please let me know what availability you have for this week?\nAgent: Got it. Let me check available times for a new patient consultation this week 1 moment while I fetch the openings\nPatient: I'm ready to hear the available times, can you please go ahead and let me know what options I have for this week?\nAgent: There are no available new patient consultation appointments this week. Would you like to look at openings for next week or another time?\nPatient: I'd like to look at openings for next week, can you please let me know what options I have then?\nAgent: Got it. Let me check available new patient consultation times for next week, 1 moment while I fax the openings.\nPatient: I'm ready to hear the available times for next week, can you please go ahead and let me know what options I have.\nAgent: Here are the openings for next week with Dr. Adam Bricker. As soon as this Monday, March 2nd at 10:30 a.m. there are also slots on Tuesday, March 3rd at 9:00 a.m. and 9:45 a.m.\nPatient: I'd like to schedule the appointment with Dr. Adam Bricker on Monday, March 2nd at 10:30 a.m., can you please confirm my full name is F-N-U Aakash for the appointment.\nAgent: You like a book Monday March 2nd at 10:30 a.m. with Dr. Adam Bricker, I have your name as Foo. Can you confirm if you want the appointment under fnu or F?\nPatient: My full name is spelled out as F-N-U Aakash, could you please confirm the appointment under that name.\nAgent: Got it. I'll confirm your appointment as f n u. A, i c h for Monday. March 2nd at 10:30 a.m. with Dr. Adam Brooker. What is the main reason for your visit?\nPatient: My main reason for the visit is a general check-up, and I'd like to confirm that my appointment is scheduled under the correct name, F-N-U Aakash.\nAgent: your appointment is confirmed for Monday, March 2nd at 10:30 a.m. with\nPatient: My appointment is confirmed for Monday, March 2nd at 10:30 a.m. with Dr. Adam Bricker, is that correct, and can you please confirm my date of birth is July 4, 2000, for the records.\nAgent: Yes, your appointment is confirmed for Monday. March 2nd at 10:30 a.m. with Dr. Adam Bricker, I have your date of birth is July. 4th 2000.\nPatient: Is there any additional information or paperwork I need to bring with me to the appointment on Monday, and what is the estimated duration of the appointment?\nAgent: Please bring a government-issued photo ID and your insurance card. The appointment will last about 45 minutes, no extra paperwork is needed unless the clinic contacts you before your visit."
+}

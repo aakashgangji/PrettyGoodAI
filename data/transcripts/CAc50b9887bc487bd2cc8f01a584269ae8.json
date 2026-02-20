@@ -1,0 +1,154 @@
+{
+  "call_sid": "CAc50b9887bc487bd2cc8f01a584269ae8",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "And training purposes.",
+      "timestamp": 1771542854.872651
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule an appointment, can you please help me with that.",
+      "timestamp": 1771542855.2381282
+    },
+    {
+      "speaker": "agent",
+      "text": "Am I speaking with the new?",
+      "timestamp": 1771542863.823503
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm the patient, my name is FNU Aakash, and I'd like to schedule an appointment, can you please assist me with that.",
+      "timestamp": 1771542864.0859962
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it to help you schedule an appointment, can you please tell me your date of birth?",
+      "timestamp": 1771542878.617207
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771542878.907937
+    },
+    {
+      "speaker": "agent",
+      "text": "Can you please provide your full name? Including your first, and last name?",
+      "timestamp": 1771542890.7943082
+    },
+    {
+      "speaker": "patient",
+      "text": "My full name is F-N-U Aakash, and I've already provided that information earlier.",
+      "timestamp": 1771542891.129827
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it for new.",
+      "timestamp": 1771542902.835874
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd appreciate it if we could move forward with scheduling my appointment, could you please let me know what availability you have?",
+      "timestamp": 1771542903.134194
+    },
+    {
+      "speaker": "agent",
+      "text": "Procedure or physical therapy session.",
+      "timestamp": 1771542915.418968
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm looking for a general check-up, could you please let me know what availability you have for a doctor's appointment.",
+      "timestamp": 1771542915.72897
+    },
+    {
+      "speaker": "agent",
+      "text": "We don't have a specific General checkup appointment.",
+      "timestamp": 1771542928.123397
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule a general health appointment with a doctor, can you please let me know what type of appointment I can schedule that would be similar to a general check-up.",
+      "timestamp": 1771542928.691473
+    },
+    {
+      "speaker": "agent",
+      "text": "For a General Health visit, the best fit would be a new patient consultation. If this is your first visit or a follow-up consultation, if you've seen our providers before these appointments cover, your symptoms medical history, and next steps for care,",
+      "timestamp": 1771542955.792983
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule a new patient consultation, can you please let me know what availability you have for this type of appointment.",
+      "timestamp": 1771542956.0301561
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. I'll check available times for a new patient consultation. Would you prefer mornings or afternoon?",
+      "timestamp": 1771542972.3466618
+    },
+    {
+      "speaker": "patient",
+      "text": "I would prefer mornings, can you please let me know what specific dates and times are available.",
+      "timestamp": 1771542972.5984871
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check morning availability for a new patient consultation 1 moment while I fetch the options for you. There are no morning appointments available in the next week.",
+      "timestamp": 1771542991.969276
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to know if there are any afternoon appointments available in the next week, or if I can schedule something for the following week.",
+      "timestamp": 1771542992.3892648
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check for afternoon appointments in the next week. First, if nothing is available. I'll look at the following week. 1 moment, while I fetch those options, there are no afternoon, appointments available in the next week either. Would you like me to check for openings the week after next?",
+      "timestamp": 1771543020.813984
+    },
+    {
+      "speaker": "patient",
+      "text": "Yes, please check for openings the week after next, I'd like to schedule a new patient consultation as soon as possible.",
+      "timestamp": 1771543021.178328
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. I'll check for the earliest available afternoon appointments for a new patient consultation the week after next 1 moment, while I look that up.",
+      "timestamp": 1771543042.887331
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd appreciate it if you could let me know the specific dates and times available for a new patient consultation the week after next, so I can schedule my appointment.",
+      "timestamp": 1771543043.369407
+    },
+    {
+      "speaker": "agent",
+      "text": "Here are the available afternoon slots for a new patient consultation the week after next. All with Dr. Duvi Howser on Tuesday March, 3rd 12:00 p.m. 1:30 p.m. 2:15 p.m.",
+      "timestamp": 1771543068.2816699
+    },
+    {
+      "speaker": "patient",
+      "text": "I would like to schedule the 1:30 p.m. appointment with Dr. Duvi Howser on Tuesday, March 3rd, can you please confirm that my appointment is scheduled.",
+      "timestamp": 1771543068.713192
+    },
+    {
+      "speaker": "agent",
+      "text": "Your appointment is confirmed for Tuesday. March 3rd at 1:30 p.m. with Dr. Dudy Howser, please bring a government-issued photo ID and your insurance card.",
+      "timestamp": 1771543093.751272
+    },
+    {
+      "speaker": "patient",
+      "text": "I've confirmed my appointment, thank you for your help, is there anything else I need to do before arriving at the clinic.",
+      "timestamp": 1771543094.198883
+    },
+    {
+      "speaker": "agent",
+      "text": "You're all set.",
+      "timestamp": 1771543104.895961
+    }
+  ],
+  "conversation": "Agent: And training purposes.\nPatient: I'd like to schedule an appointment, can you please help me with that.\nAgent: Am I speaking with the new?\nPatient: I'm the patient, my name is FNU Aakash, and I'd like to schedule an appointment, can you please assist me with that.\nAgent: Got it to help you schedule an appointment, can you please tell me your date of birth?\nPatient: My date of birth is July 4, 2000.\nAgent: Can you please provide your full name? Including your first, and last name?\nPatient: My full name is F-N-U Aakash, and I've already provided that information earlier.\nAgent: Got it for new.\nPatient: I'd appreciate it if we could move forward with scheduling my appointment, could you please let me know what availability you have?\nAgent: Procedure or physical therapy session.\nPatient: I'm looking for a general check-up, could you please let me know what availability you have for a doctor's appointment.\nAgent: We don't have a specific General checkup appointment.\nPatient: I'd like to schedule a general health appointment with a doctor, can you please let me know what type of appointment I can schedule that would be similar to a general check-up.\nAgent: For a General Health visit, the best fit would be a new patient consultation. If this is your first visit or a follow-up consultation, if you've seen our providers before these appointments cover, your symptoms medical history, and next steps for care,\nPatient: I'd like to schedule a new patient consultation, can you please let me know what availability you have for this type of appointment.\nAgent: Got it. I'll check available times for a new patient consultation. Would you prefer mornings or afternoon?\nPatient: I would prefer mornings, can you please let me know what specific dates and times are available.\nAgent: Let me check morning availability for a new patient consultation 1 moment while I fetch the options for you. There are no morning appointments available in the next week.\nPatient: I'd like to know if there are any afternoon appointments available in the next week, or if I can schedule something for the following week.\nAgent: Let me check for afternoon appointments in the next week. First, if nothing is available. I'll look at the following week. 1 moment, while I fetch those options, there are no afternoon, appointments available in the next week either. Would you like me to check for openings the week after next?\nPatient: Yes, please check for openings the week after next, I'd like to schedule a new patient consultation as soon as possible.\nAgent: Got it. I'll check for the earliest available afternoon appointments for a new patient consultation the week after next 1 moment, while I look that up.\nPatient: I'd appreciate it if you could let me know the specific dates and times available for a new patient consultation the week after next, so I can schedule my appointment.\nAgent: Here are the available afternoon slots for a new patient consultation the week after next. All with Dr. Duvi Howser on Tuesday March, 3rd 12:00 p.m. 1:30 p.m. 2:15 p.m.\nPatient: I would like to schedule the 1:30 p.m. appointment with Dr. Duvi Howser on Tuesday, March 3rd, can you please confirm that my appointment is scheduled.\nAgent: Your appointment is confirmed for Tuesday. March 3rd at 1:30 p.m. with Dr. Dudy Howser, please bring a government-issued photo ID and your insurance card.\nPatient: I've confirmed my appointment, thank you for your help, is there anything else I need to do before arriving at the clinic.\nAgent: You're all set."
+}

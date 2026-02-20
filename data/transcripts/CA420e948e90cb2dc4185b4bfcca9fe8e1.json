@@ -1,0 +1,134 @@
+{
+  "call_sid": "CA420e948e90cb2dc4185b4bfcca9fe8e1",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "And training purposes.",
+      "timestamp": 1771543600.739933
+    },
+    {
+      "speaker": "patient",
+      "text": "I didn't quite catch what you were saying, could you please start again or state the purpose of the call.",
+      "timestamp": 1771543601.301943
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Can you please tell me your date of birth to verify your identity?",
+      "timestamp": 1771543617.869296
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771543618.312597
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks.",
+      "timestamp": 1771543627.582227
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule an appointment, could you please let me know what availability you have.",
+      "timestamp": 1771543627.93035
+    },
+    {
+      "speaker": "agent",
+      "text": "I'll help with that.",
+      "timestamp": 1771543637.8960981
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm available most weekdays, can you tell me what days and times the doctor has available for an appointment.",
+      "timestamp": 1771543638.236335
+    },
+    {
+      "speaker": "agent",
+      "text": "I'll need your full name along with your date of birth. To look up, appointment options, could you please provide your first and last name?",
+      "timestamp": 1771543655.72145
+    },
+    {
+      "speaker": "patient",
+      "text": "My full name is F-N-U Aakash, and I've already provided my date of birth as July 4, 2000.",
+      "timestamp": 1771543655.955637
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for confirming. How can I help you today?",
+      "timestamp": 1771543669.983448
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule an appointment, could you please let me know what days and times the doctor has available.",
+      "timestamp": 1771543670.279572
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. We offer several types of appointments. Like new patient, consultations, follow-ups, procedures and physical therapy. What type of appointment? Would you like to book?",
+      "timestamp": 1771543690.051956
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to book a new patient appointment, could you please let me know the available days and times for that.",
+      "timestamp": 1771543690.321414
+    },
+    {
+      "speaker": "agent",
+      "text": "To find the best options. Can you tell me if this is your first visit a follow-up, a procedure or physical therapy, this helps me check the right schedule for you.",
+      "timestamp": 1771543709.2648609
+    },
+    {
+      "speaker": "patient",
+      "text": "I've already mentioned it's a new patient appointment, and as I'm visiting for the first time, I don't have any follow-up, procedure, or physical therapy scheduled, so please check the new patient schedule for me.",
+      "timestamp": 1771543709.719668
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. I'll check new patient consultation openings for you. Do you have a preferred doctor or should I look for the first available provider?",
+      "timestamp": 1771543733.2001998
+    },
+    {
+      "speaker": "patient",
+      "text": "I don't have a preferred doctor, so please look for the first available provider, and let me know the available days and times for a new patient appointment.",
+      "timestamp": 1771543733.5737019
+    },
+    {
+      "speaker": "agent",
+      "text": "There aren't any new patient appointments available in the next week, would you like me to check for openings later in the month or in a specific month? You know your preference?",
+      "timestamp": 1771543755.110661
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like you to check for openings later in the month, please let me know what's available after next week.",
+      "timestamp": 1771543755.5509062
+    },
+    {
+      "speaker": "agent",
+      "text": "The next available. New patient. Appointments are on Tuesday. March, 3rd. I have openings at 9:45 a.m. with Dr. Bricker 12 p.m. with Dr. Dubbie Howser",
+      "timestamp": 1771543775.4886038
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule the 9:45 a.m. appointment with Dr. Bricker on Tuesday, March 3rd, can you please confirm if that's booked for me.",
+      "timestamp": 1771543775.969471
+    },
+    {
+      "speaker": "agent",
+      "text": "Your new patient. Appointment is booked for Tuesday, March 3rd at 9:45 a.m. with Dr. Pricker",
+      "timestamp": 1771543795.8316422
+    },
+    {
+      "speaker": "patient",
+      "text": "I think there may be a mistake, you said Dr. Pricker, but I booked an appointment with Dr. Bricker, can you please confirm the correct doctor's name.",
+      "timestamp": 1771543796.244662
+    },
+    {
+      "speaker": "agent",
+      "text": "Apologies for the confusion, your appointment is with Dr. Bricker on Tuesday, March, 3rd at 9:45. A.m. let me know if you need anything else.",
+      "timestamp": 1771543816.698758
+    }
+  ],
+  "conversation": "Agent: And training purposes.\nPatient: I didn't quite catch what you were saying, could you please start again or state the purpose of the call.\nAgent: Got it. Can you please tell me your date of birth to verify your identity?\nPatient: My date of birth is July 4, 2000.\nAgent: Thanks.\nPatient: I'd like to schedule an appointment, could you please let me know what availability you have.\nAgent: I'll help with that.\nPatient: I'm available most weekdays, can you tell me what days and times the doctor has available for an appointment.\nAgent: I'll need your full name along with your date of birth. To look up, appointment options, could you please provide your first and last name?\nPatient: My full name is F-N-U Aakash, and I've already provided my date of birth as July 4, 2000.\nAgent: Thank you for confirming. How can I help you today?\nPatient: I'd like to schedule an appointment, could you please let me know what days and times the doctor has available.\nAgent: Got it. We offer several types of appointments. Like new patient, consultations, follow-ups, procedures and physical therapy. What type of appointment? Would you like to book?\nPatient: I'd like to book a new patient appointment, could you please let me know the available days and times for that.\nAgent: To find the best options. Can you tell me if this is your first visit a follow-up, a procedure or physical therapy, this helps me check the right schedule for you.\nPatient: I've already mentioned it's a new patient appointment, and as I'm visiting for the first time, I don't have any follow-up, procedure, or physical therapy scheduled, so please check the new patient schedule for me.\nAgent: Got it. I'll check new patient consultation openings for you. Do you have a preferred doctor or should I look for the first available provider?\nPatient: I don't have a preferred doctor, so please look for the first available provider, and let me know the available days and times for a new patient appointment.\nAgent: There aren't any new patient appointments available in the next week, would you like me to check for openings later in the month or in a specific month? You know your preference?\nPatient: I'd like you to check for openings later in the month, please let me know what's available after next week.\nAgent: The next available. New patient. Appointments are on Tuesday. March, 3rd. I have openings at 9:45 a.m. with Dr. Bricker 12 p.m. with Dr. Dubbie Howser\nPatient: I'd like to schedule the 9:45 a.m. appointment with Dr. Bricker on Tuesday, March 3rd, can you please confirm if that's booked for me.\nAgent: Your new patient. Appointment is booked for Tuesday, March 3rd at 9:45 a.m. with Dr. Pricker\nPatient: I think there may be a mistake, you said Dr. Pricker, but I booked an appointment with Dr. Bricker, can you please confirm the correct doctor's name.\nAgent: Apologies for the confusion, your appointment is with Dr. Bricker on Tuesday, March, 3rd at 9:45. A.m. let me know if you need anything else."
+}

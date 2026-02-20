@@ -1,0 +1,149 @@
+{
+  "call_sid": "CAa4c987a2e54ab3685347c864197a9097",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "And training purposes.",
+      "timestamp": 1771544094.840617
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule an appointment, could you please assist me with that.",
+      "timestamp": 1771544095.220741
+    },
+    {
+      "speaker": "agent",
+      "text": "Am I speaking with Snoop?",
+      "timestamp": 1771544104.2596102
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is FNU Aakash, and I'd like to schedule an appointment, could you please assist me with that.",
+      "timestamp": 1771544104.50384
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Can you please provide your date of birth? So I can verify your information before scheduling your appointment.",
+      "timestamp": 1771544121.548509
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771544121.8126779
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks. Can you also provide your full name, including your first and last name?",
+      "timestamp": 1771544138.1273012
+    },
+    {
+      "speaker": "patient",
+      "text": "My full name is F-N-U Aakash, and I've already provided it earlier.",
+      "timestamp": 1771544138.368441
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it for new. What type of appointment? Would you like to schedule? For example, a new patient consultation, follow-up procedure or physical therapy session.",
+      "timestamp": 1771544156.993981
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule a new patient consultation, could you please let me know what availability you have this week.",
+      "timestamp": 1771544157.467766
+    },
+    {
+      "speaker": "agent",
+      "text": "We have openings for new patient consultations this week. Let me check the available times for you. There are no openings for a new patient consultation this week.",
+      "timestamp": 1771544177.909222
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule for the next available opening, could you please check the schedule for the following week.",
+      "timestamp": 1771544178.437959
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay, let me check the next available openings for a new patient consultation next week 1 moment. While I look that up the next available opening is Tuesday, March 3rd at 12:00 p.m. with Dr. Doogie Howser. There are also slots at 2:15 p.m. and 3 p.m. that day.",
+      "timestamp": 1771544205.4493492
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule the 2:15 p.m. slot with Dr. Doogie Howser on Tuesday, March 3rd, can you please confirm my appointment.",
+      "timestamp": 1771544205.7700758
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me confirm your booking a new patient consultation with Dr. Dudy Howser on Tuesday, March 3rd at 2:15 p.m.",
+      "timestamp": 1771544225.500194
+    },
+    {
+      "speaker": "patient",
+      "text": "My doctor's name is Dr. Doogie Howser, not Dr. Dudy Howser, could you please confirm it correctly.",
+      "timestamp": 1771544226.010633
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood you'd like to book with Dr. Duty Hower, on Tuesday, March, 3rd at 2:15 p.m. for a new patient consultation. Is that correct before I schedule it?",
+      "timestamp": 1771544246.157599
+    },
+    {
+      "speaker": "patient",
+      "text": "My doctor's name is Dr. Doogie Howser, not Dr. Duty Hower, could you please confirm it correctly as we previously discussed.",
+      "timestamp": 1771544246.5918238
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it to confirm. You want to schedule a new patient consultation with Dr. Dudy Howser on Tuesday, March 3rd at 2:15 p.m. is that correct?",
+      "timestamp": 1771544266.19255
+    },
+    {
+      "speaker": "patient",
+      "text": "My doctor's name is Dr. Doogie Howser, I've mentioned it multiple times, please confirm it correctly before scheduling the appointment.",
+      "timestamp": 1771544266.700785
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you for clarifying to confirm. You want to schedule a new patient consultation with Dr. Dundy Howser on Tuesday, March 3rd at 2:15 p.m. is that correct?",
+      "timestamp": 1771544288.961853
+    },
+    {
+      "speaker": "patient",
+      "text": "My doctor's name is Dr. Doogie Howser, I've mentioned it multiple times, please confirm it correctly as we previously discussed. If not, I would like to speak with a live agent to schedule my appointment.",
+      "timestamp": 1771544289.604343
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand you want to schedule with Dr. Doogee Howser on Tuesday, March 3rd at 2:15 p.m.",
+      "timestamp": 1771544312.849697
+    },
+    {
+      "speaker": "patient",
+      "text": "Yes, that's correct, I would like to schedule a new patient consultation with Dr. Doogie Howser on Tuesday, March 3rd at 2:15 p.m., please confirm my appointment is scheduled.",
+      "timestamp": 1771544313.1708212
+    },
+    {
+      "speaker": "agent",
+      "text": "Your appointment is confirmed for a new patient consultation with Dr. Duty Howser on Tuesday, March 3rd at 2:15 p.m. please bring a government-issue photo ID and your insurance card.",
+      "timestamp": 1771544344.240702
+    },
+    {
+      "speaker": "patient",
+      "text": "My appointment is with Dr. Doogie Howser, not Dr. Duty Howser, I would like to speak with a live agent to ensure my appointment is scheduled correctly.",
+      "timestamp": 1771544344.630381
+    },
+    {
+      "speaker": "agent",
+      "text": "Want to speak with someone else, but I have the same level of access as the supervisor and can assist with all your needs. If you still want to speak with a live agent, I can connect you to our Clinic support team. Now, please stay on the line while I transfer your call,",
+      "timestamp": 1771544375.8268
+    },
+    {
+      "speaker": "patient",
+      "text": "I would appreciate it if you could transfer the call to a live agent so they can confirm my appointment details accurately, specifically with Dr. Doogie Howser.",
+      "timestamp": 1771544376.2046678
+    }
+  ],
+  "conversation": "Agent: And training purposes.\nPatient: I'd like to schedule an appointment, could you please assist me with that.\nAgent: Am I speaking with Snoop?\nPatient: My name is FNU Aakash, and I'd like to schedule an appointment, could you please assist me with that.\nAgent: Got it. Can you please provide your date of birth? So I can verify your information before scheduling your appointment.\nPatient: My date of birth is July 4, 2000.\nAgent: Thanks. Can you also provide your full name, including your first and last name?\nPatient: My full name is F-N-U Aakash, and I've already provided it earlier.\nAgent: Got it for new. What type of appointment? Would you like to schedule? For example, a new patient consultation, follow-up procedure or physical therapy session.\nPatient: I'd like to schedule a new patient consultation, could you please let me know what availability you have this week.\nAgent: We have openings for new patient consultations this week. Let me check the available times for you. There are no openings for a new patient consultation this week.\nPatient: I'd like to schedule for the next available opening, could you please check the schedule for the following week.\nAgent: Okay, let me check the next available openings for a new patient consultation next week 1 moment. While I look that up the next available opening is Tuesday, March 3rd at 12:00 p.m. with Dr. Doogie Howser. There are also slots at 2:15 p.m. and 3 p.m. that day.\nPatient: I'd like to schedule the 2:15 p.m. slot with Dr. Doogie Howser on Tuesday, March 3rd, can you please confirm my appointment.\nAgent: Let me confirm your booking a new patient consultation with Dr. Dudy Howser on Tuesday, March 3rd at 2:15 p.m.\nPatient: My doctor's name is Dr. Doogie Howser, not Dr. Dudy Howser, could you please confirm it correctly.\nAgent: Understood you'd like to book with Dr. Duty Hower, on Tuesday, March, 3rd at 2:15 p.m. for a new patient consultation. Is that correct before I schedule it?\nPatient: My doctor's name is Dr. Doogie Howser, not Dr. Duty Hower, could you please confirm it correctly as we previously discussed.\nAgent: Got it to confirm. You want to schedule a new patient consultation with Dr. Dudy Howser on Tuesday, March 3rd at 2:15 p.m. is that correct?\nPatient: My doctor's name is Dr. Doogie Howser, I've mentioned it multiple times, please confirm it correctly before scheduling the appointment.\nAgent: Thank you for clarifying to confirm. You want to schedule a new patient consultation with Dr. Dundy Howser on Tuesday, March 3rd at 2:15 p.m. is that correct?\nPatient: My doctor's name is Dr. Doogie Howser, I've mentioned it multiple times, please confirm it correctly as we previously discussed. If not, I would like to speak with a live agent to schedule my appointment.\nAgent: I understand you want to schedule with Dr. Doogee Howser on Tuesday, March 3rd at 2:15 p.m.\nPatient: Yes, that's correct, I would like to schedule a new patient consultation with Dr. Doogie Howser on Tuesday, March 3rd at 2:15 p.m., please confirm my appointment is scheduled.\nAgent: Your appointment is confirmed for a new patient consultation with Dr. Duty Howser on Tuesday, March 3rd at 2:15 p.m. please bring a government-issue photo ID and your insurance card.\nPatient: My appointment is with Dr. Doogie Howser, not Dr. Duty Howser, I would like to speak with a live agent to ensure my appointment is scheduled correctly.\nAgent: Want to speak with someone else, but I have the same level of access as the supervisor and can assist with all your needs. If you still want to speak with a live agent, I can connect you to our Clinic support team. Now, please stay on the line while I transfer your call,\nPatient: I would appreciate it if you could transfer the call to a live agent so they can confirm my appointment details accurately, specifically with Dr. Doogie Howser."
+}

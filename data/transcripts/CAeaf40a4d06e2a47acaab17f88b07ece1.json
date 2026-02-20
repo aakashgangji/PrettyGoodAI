@@ -1,0 +1,199 @@
+{
+  "call_sid": "CAeaf40a4d06e2a47acaab17f88b07ece1",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "And training purposes.",
+      "timestamp": 1771539029.152653
+    },
+    {
+      "speaker": "patient",
+      "text": "I didn't quite catch what you were saying, could you please start again or state the purpose of the call?",
+      "timestamp": 1771539029.415976
+    },
+    {
+      "speaker": "agent",
+      "text": "How may I help you today?",
+      "timestamp": 1771539042.055016
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm calling to schedule an appointment, could you please let me know what availability you have this week?",
+      "timestamp": 1771539042.3120158
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. Can I get your date of birth to verify your identity before I check the schedule?",
+      "timestamp": 1771539058.849443
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771539059.056024
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks for the new. What type of appointment? Would you like to schedule?",
+      "timestamp": 1771539071.9554088
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule a general check-up, can you please let me know what times are available this week?",
+      "timestamp": 1771539072.2374
+    },
+    {
+      "speaker": "agent",
+      "text": "we have several types of appointments available this week, like new patient, consultations, follow-ups, procedures, and physical therapy,",
+      "timestamp": 1771539091.256612
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm interested in a general check-up, could you please specify the available times for that type of appointment this week?",
+      "timestamp": 1771539091.5814579
+    },
+    {
+      "speaker": "agent",
+      "text": "For a general checkup the closest match is a new patient consultation or a follow-up consultation. Are you looking for your first visit here or is this a return visit after a previous appointment",
+      "timestamp": 1771539113.273858
+    },
+    {
+      "speaker": "patient",
+      "text": "This is a return visit, I've been to the clinic before, so I'd like to schedule a follow-up consultation, can you please let me know the available times for that.",
+      "timestamp": 1771539113.673901
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it, you'd like a follow-up consultation. Let me check the available times for follow-up consultations this week. 1 moment, while I fetch the schedule we have follow-up consultations available this Friday, February 20th,",
+      "timestamp": 1771539141.170183
+    },
+    {
+      "speaker": "patient",
+      "text": "What times are available on Friday, February 20th, and are there any morning or early afternoon slots open?",
+      "timestamp": 1771539141.586001
+    },
+    {
+      "speaker": "agent",
+      "text": "On Friday February 20th, we have follow-up consultations at 1:00 p.m. and 2 p.m. both are in the early afternoon. There are no morning slots available that day.",
+      "timestamp": 1771539162.271443
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule the 1:00 p.m. follow-up consultation on Friday, February 20th, can you please confirm that appointment.",
+      "timestamp": 1771539162.610998
+    },
+    {
+      "speaker": "agent",
+      "text": "You're requesting a follow-up consultation at 1:00 p.m. on Friday, February 20th.",
+      "timestamp": 1771539178.352546
+    },
+    {
+      "speaker": "patient",
+      "text": "That's correct, I'd like to confirm the 1:00 p.m. follow-up consultation on Friday, February 20th, is there anything else I need to do or provide before we finalize the appointment.",
+      "timestamp": 1771539178.815105
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks. Before we finalize. Can you tell me the reason for your visit? This helps the provider prepare for your follow-up.",
+      "timestamp": 1771539199.444677
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm just coming in for a routine check-up, I don't have any specific concerns or issues I'd like to address during the visit.",
+      "timestamp": 1771539199.9345
+    },
+    {
+      "speaker": "agent",
+      "text": "Your follow-up consultation is confirmed for Friday. February 20th at 1:00 p.m. with Dr. Duty Howser please bring a government-issued photo ID and your insurance card.",
+      "timestamp": 1771539224.3179069
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to confirm that I don't need to fill out any paperwork beforehand, and what's the best way to get to the clinic if I'm running a bit behind schedule.",
+      "timestamp": 1771539224.73882
+    },
+    {
+      "speaker": "agent",
+      "text": "You don't need to fill out any paperwork beforehand. Just bring your photo ID and insurance card.",
+      "timestamp": 1771539246.770331
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd appreciate it if you could also provide me with directions or parking information to help me get to the clinic on time.",
+      "timestamp": 1771539247.0991821
+    },
+    {
+      "speaker": "agent",
+      "text": "I'm not able to provide directions or parking details but the clinic address will be on your appointment. Reminder.",
+      "timestamp": 1771539264.060873
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to know my name is required for the appointment confirmation, could you please confirm if you have my name on file or if I need to provide it.",
+      "timestamp": 1771539264.4897332
+    },
+    {
+      "speaker": "agent",
+      "text": "I have your name on file as Fu and that's all that's needed for your appointment confirmation. No, further action is required on your part. Would you like a text reminder, for your appointment?",
+      "timestamp": 1771539287.5573518
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is FNU Aakash, I'd like to correct the name on file, and yes, I would like a text reminder for my appointment.",
+      "timestamp": 1771539287.989942
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. You like your name updated to fnu cash and want to text reminder for your appointment?",
+      "timestamp": 1771539306.370095
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is actually FNU Aakash, not FNU Cash, can you please update it correctly in your system.",
+      "timestamp": 1771539306.812196
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood you want your name updated to fnu AI cache?",
+      "timestamp": 1771539322.692703
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is FNU Aakash, please update it correctly in your system as I previously mentioned, and confirm that my appointment details are accurate.",
+      "timestamp": 1771539323.2687669
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand you want your name updated to fnu AI cache.",
+      "timestamp": 1771539342.535428
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is FNU Aakash, I'd appreciate it if you could update it correctly in your system, and confirm my appointment details are accurate for the 1:00 p.m. follow-up consultation on Friday, February 20th.",
+      "timestamp": 1771539342.911377
+    },
+    {
+      "speaker": "agent",
+      "text": "I understand you. What your name updated to fnu. A, your appointment is confirmed for Friday. February 20th at 1 p.m. with Dr. Dudy Howser, please, bring your photo ID and insurance card.",
+      "timestamp": 1771539372.60372
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to confirm one last time that my name is updated to FNU Aakash in your system, and I'm confirmed for the 1:00 p.m. follow-up consultation on Friday, February 20th.",
+      "timestamp": 1771539373.117655
+    },
+    {
+      "speaker": "agent",
+      "text": "I've noted your request to update your name to fmu. I cash.",
+      "timestamp": 1771539394.398832
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to confirm my name is updated correctly to FNU Aakash, not FNU Cash or any other variation, to ensure my records are accurate. Can you please verify that my name has been updated correctly in your system?",
+      "timestamp": 1771539394.9561238
+    }
+  ],
+  "conversation": "Agent: And training purposes.\nPatient: I didn't quite catch what you were saying, could you please start again or state the purpose of the call?\nAgent: How may I help you today?\nPatient: I'm calling to schedule an appointment, could you please let me know what availability you have this week?\nAgent: Got it. Can I get your date of birth to verify your identity before I check the schedule?\nPatient: My date of birth is July 4, 2000.\nAgent: Thanks for the new. What type of appointment? Would you like to schedule?\nPatient: I'd like to schedule a general check-up, can you please let me know what times are available this week?\nAgent: we have several types of appointments available this week, like new patient, consultations, follow-ups, procedures, and physical therapy,\nPatient: I'm interested in a general check-up, could you please specify the available times for that type of appointment this week?\nAgent: For a general checkup the closest match is a new patient consultation or a follow-up consultation. Are you looking for your first visit here or is this a return visit after a previous appointment\nPatient: This is a return visit, I've been to the clinic before, so I'd like to schedule a follow-up consultation, can you please let me know the available times for that.\nAgent: Got it, you'd like a follow-up consultation. Let me check the available times for follow-up consultations this week. 1 moment, while I fetch the schedule we have follow-up consultations available this Friday, February 20th,\nPatient: What times are available on Friday, February 20th, and are there any morning or early afternoon slots open?\nAgent: On Friday February 20th, we have follow-up consultations at 1:00 p.m. and 2 p.m. both are in the early afternoon. There are no morning slots available that day.\nPatient: I'd like to schedule the 1:00 p.m. follow-up consultation on Friday, February 20th, can you please confirm that appointment.\nAgent: You're requesting a follow-up consultation at 1:00 p.m. on Friday, February 20th.\nPatient: That's correct, I'd like to confirm the 1:00 p.m. follow-up consultation on Friday, February 20th, is there anything else I need to do or provide before we finalize the appointment.\nAgent: Thanks. Before we finalize. Can you tell me the reason for your visit? This helps the provider prepare for your follow-up.\nPatient: I'm just coming in for a routine check-up, I don't have any specific concerns or issues I'd like to address during the visit.\nAgent: Your follow-up consultation is confirmed for Friday. February 20th at 1:00 p.m. with Dr. Duty Howser please bring a government-issued photo ID and your insurance card.\nPatient: I'd like to confirm that I don't need to fill out any paperwork beforehand, and what's the best way to get to the clinic if I'm running a bit behind schedule.\nAgent: You don't need to fill out any paperwork beforehand. Just bring your photo ID and insurance card.\nPatient: I'd appreciate it if you could also provide me with directions or parking information to help me get to the clinic on time.\nAgent: I'm not able to provide directions or parking details but the clinic address will be on your appointment. Reminder.\nPatient: I'd like to know my name is required for the appointment confirmation, could you please confirm if you have my name on file or if I need to provide it.\nAgent: I have your name on file as Fu and that's all that's needed for your appointment confirmation. No, further action is required on your part. Would you like a text reminder, for your appointment?\nPatient: My name is FNU Aakash, I'd like to correct the name on file, and yes, I would like a text reminder for my appointment.\nAgent: Got it. You like your name updated to fnu cash and want to text reminder for your appointment?\nPatient: My name is actually FNU Aakash, not FNU Cash, can you please update it correctly in your system.\nAgent: Understood you want your name updated to fnu AI cache?\nPatient: My name is FNU Aakash, please update it correctly in your system as I previously mentioned, and confirm that my appointment details are accurate.\nAgent: I understand you want your name updated to fnu AI cache.\nPatient: My name is FNU Aakash, I'd appreciate it if you could update it correctly in your system, and confirm my appointment details are accurate for the 1:00 p.m. follow-up consultation on Friday, February 20th.\nAgent: I understand you. What your name updated to fnu. A, your appointment is confirmed for Friday. February 20th at 1 p.m. with Dr. Dudy Howser, please, bring your photo ID and insurance card.\nPatient: I'd like to confirm one last time that my name is updated to FNU Aakash in your system, and I'm confirmed for the 1:00 p.m. follow-up consultation on Friday, February 20th.\nAgent: I've noted your request to update your name to fmu. I cash.\nPatient: I'd like to confirm my name is updated correctly to FNU Aakash, not FNU Cash or any other variation, to ensure my records are accurate. Can you please verify that my name has been updated correctly in your system?"
+}

@@ -1,0 +1,109 @@
+{
+  "call_sid": "CAcf02adc805a7fae9297c06d9c4ae7645",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "And training purposes.",
+      "timestamp": 1771543391.889268
+    },
+    {
+      "speaker": "patient",
+      "text": "I didn't quite catch what you said, could you please start again and state the purpose of the call.",
+      "timestamp": 1771543392.327631
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it. How can I help you today?",
+      "timestamp": 1771543406.013361
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm calling to schedule an appointment, could you please let me know what availability you have this week?",
+      "timestamp": 1771543406.500025
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it.",
+      "timestamp": 1771543415.440214
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd appreciate it if you could provide me with a list of available time slots, and I'm available to come in anytime after 2 PM.",
+      "timestamp": 1771543415.8998349
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood before I text for available appointments. Can you please confirm your date of birth? This helps me verify your identity.",
+      "timestamp": 1771543436.559621
+    },
+    {
+      "speaker": "patient",
+      "text": "My date of birth is July 4, 2000.",
+      "timestamp": 1771543436.8204029
+    },
+    {
+      "speaker": "agent",
+      "text": "I'll need your full name first and last along with your date of birth. To look up your information.",
+      "timestamp": 1771543451.9847198
+    },
+    {
+      "speaker": "patient",
+      "text": "My full name is F-N-U Aakash, and as I mentioned earlier, my date of birth is July 4, 2000.",
+      "timestamp": 1771543452.29042
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it for new. What type of appointment would you like to schedule?",
+      "timestamp": 1771543468.420984
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule a general check-up, can you please let me know what time slots are available after 2 PM this week.",
+      "timestamp": 1771543468.797336
+    },
+    {
+      "speaker": "agent",
+      "text": "Understood what type of appointment do you need this week?",
+      "timestamp": 1771543481.7558541
+    },
+    {
+      "speaker": "patient",
+      "text": "I already mentioned I need a general check-up, could you please provide me with the available time slots after 2 PM this week as we previously discussed.",
+      "timestamp": 1771543482.058916
+    },
+    {
+      "speaker": "agent",
+      "text": "Got it for a general checkup, we'll book a follow-up consultation. Let me check for available times after 2:00 p.m. this week.",
+      "timestamp": 1771543502.10559
+    },
+    {
+      "speaker": "patient",
+      "text": "Please go ahead and provide me with the available time slots after 2 PM this week for a general check-up, I'm ready to schedule the appointment.",
+      "timestamp": 1771543502.623662
+    },
+    {
+      "speaker": "agent",
+      "text": "We have an opening for a follow-up consultation. This Friday, February 20th at 2:00 p.m. with Dr. Dudy Howser",
+      "timestamp": 1771543522.8506382
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule the appointment with Dr. Dudy Howser this Friday at 2:00 p.m., can you please confirm that it's booked under my name, F-N-U Aakash.",
+      "timestamp": 1771543523.178966
+    },
+    {
+      "speaker": "agent",
+      "text": "Just to confirm you'd like to book a follow-up consultation with Dr. Duvie, Howser. This Friday, February 20th at 2 p.m.",
+      "timestamp": 1771543543.527039
+    },
+    {
+      "speaker": "patient",
+      "text": "That's correct, I'd like to book the appointment with Dr. Dudy Howser this Friday at 2 p.m. under my name, F-N-U Aakash, is that now confirmed and scheduled?",
+      "timestamp": 1771543543.924938
+    }
+  ],
+  "conversation": "Agent: And training purposes.\nPatient: I didn't quite catch what you said, could you please start again and state the purpose of the call.\nAgent: Got it. How can I help you today?\nPatient: I'm calling to schedule an appointment, could you please let me know what availability you have this week?\nAgent: Got it.\nPatient: I'd appreciate it if you could provide me with a list of available time slots, and I'm available to come in anytime after 2 PM.\nAgent: Understood before I text for available appointments. Can you please confirm your date of birth? This helps me verify your identity.\nPatient: My date of birth is July 4, 2000.\nAgent: I'll need your full name first and last along with your date of birth. To look up your information.\nPatient: My full name is F-N-U Aakash, and as I mentioned earlier, my date of birth is July 4, 2000.\nAgent: Got it for new. What type of appointment would you like to schedule?\nPatient: I'd like to schedule a general check-up, can you please let me know what time slots are available after 2 PM this week.\nAgent: Understood what type of appointment do you need this week?\nPatient: I already mentioned I need a general check-up, could you please provide me with the available time slots after 2 PM this week as we previously discussed.\nAgent: Got it for a general checkup, we'll book a follow-up consultation. Let me check for available times after 2:00 p.m. this week.\nPatient: Please go ahead and provide me with the available time slots after 2 PM this week for a general check-up, I'm ready to schedule the appointment.\nAgent: We have an opening for a follow-up consultation. This Friday, February 20th at 2:00 p.m. with Dr. Dudy Howser\nPatient: I'd like to schedule the appointment with Dr. Dudy Howser this Friday at 2:00 p.m., can you please confirm that it's booked under my name, F-N-U Aakash.\nAgent: Just to confirm you'd like to book a follow-up consultation with Dr. Duvie, Howser. This Friday, February 20th at 2 p.m.\nPatient: That's correct, I'd like to book the appointment with Dr. Dudy Howser this Friday at 2 p.m. under my name, F-N-U Aakash, is that now confirmed and scheduled?"
+}

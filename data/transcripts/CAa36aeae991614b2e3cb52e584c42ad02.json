@@ -1,0 +1,84 @@
+{
+  "call_sid": "CAa36aeae991614b2e3cb52e584c42ad02",
+  "scenario_id": "conversation",
+  "scenario_name": "Conversation",
+  "scenario_description": "Free-form call; patient listens and responds to whatever the agent says.",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hi. How can I help you today?",
+      "timestamp": 1771541471.832083
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm calling to schedule an appointment, could you please let me know what availability you have?",
+      "timestamp": 1771541472.107442
+    },
+    {
+      "speaker": "agent",
+      "text": "Yes, please. So",
+      "timestamp": 1771541485.31702
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule a general check-up, can you tell me what days and times are available this week or next?",
+      "timestamp": 1771541485.6831229
+    },
+    {
+      "speaker": "agent",
+      "text": "Can you please provide your date of birth and name?",
+      "timestamp": 1771541495.4202151
+    },
+    {
+      "speaker": "patient",
+      "text": "My name is F-N-U Aakash, and my date of birth is July 4, 2000.",
+      "timestamp": 1771541495.6828601
+    },
+    {
+      "speaker": "agent",
+      "text": "Thanks for that follow. Okay, I'm ready with the appointments scheduled mate or what availability do you have?",
+      "timestamp": 1771541513.664138
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd appreciate it if you could tell me what specific days and times are available for a general check-up this week or next, so I can choose a slot that suits me.",
+      "timestamp": 1771541514.011232
+    },
+    {
+      "speaker": "agent",
+      "text": "Okay, give me a minute. Let me confirm.",
+      "timestamp": 1771541529.724263
+    },
+    {
+      "speaker": "patient",
+      "text": "I'm waiting to hear the available time slots for a general check-up, could you please let me know the options for this week or next.",
+      "timestamp": 1771541530.301762
+    },
+    {
+      "speaker": "agent",
+      "text": "Uh, we have openings for consultation next week with Dr. Adam",
+      "timestamp": 1771541543.6757529
+    },
+    {
+      "speaker": "patient",
+      "text": "What specific days and times are available next week with Dr. Adam for a general check-up, and are there any morning or afternoon slots available?",
+      "timestamp": 1771541544.0522392
+    },
+    {
+      "speaker": "agent",
+      "text": "uh next week for a new patient consultation on Monday March 2nd 9:45 a.m. on Monday March 2nd at 10:30 a.m. on Tuesday March 3rd at 9:00 a.m.",
+      "timestamp": 1771541565.399327
+    },
+    {
+      "speaker": "patient",
+      "text": "I'd like to schedule the appointment for Monday, March 2nd at 9:45 a.m. with Dr. Adam, can you please confirm if that's booked for me.",
+      "timestamp": 1771541565.7638881
+    },
+    {
+      "speaker": "agent",
+      "text": "Uh yes your appointment with the doctor, Adam breaker is confirmed for Monday. March 2nd at 9:45. Please bring a government issued a photo ID and your insurance card to your appointment.",
+      "timestamp": 1771541588.6464808
+    }
+  ],
+  "conversation": "Agent: Hi. How can I help you today?\nPatient: I'm calling to schedule an appointment, could you please let me know what availability you have?\nAgent: Yes, please. So\nPatient: I'd like to schedule a general check-up, can you tell me what days and times are available this week or next?\nAgent: Can you please provide your date of birth and name?\nPatient: My name is F-N-U Aakash, and my date of birth is July 4, 2000.\nAgent: Thanks for that follow. Okay, I'm ready with the appointments scheduled mate or what availability do you have?\nPatient: I'd appreciate it if you could tell me what specific days and times are available for a general check-up this week or next, so I can choose a slot that suits me.\nAgent: Okay, give me a minute. Let me confirm.\nPatient: I'm waiting to hear the available time slots for a general check-up, could you please let me know the options for this week or next.\nAgent: Uh, we have openings for consultation next week with Dr. Adam\nPatient: What specific days and times are available next week with Dr. Adam for a general check-up, and are there any morning or afternoon slots available?\nAgent: uh next week for a new patient consultation on Monday March 2nd 9:45 a.m. on Monday March 2nd at 10:30 a.m. on Tuesday March 3rd at 9:00 a.m.\nPatient: I'd like to schedule the appointment for Monday, March 2nd at 9:45 a.m. with Dr. Adam, can you please confirm if that's booked for me.\nAgent: Uh yes your appointment with the doctor, Adam breaker is confirmed for Monday. March 2nd at 9:45. Please bring a government issued a photo ID and your insurance card to your appointment."
+}
