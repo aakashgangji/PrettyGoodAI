@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import random
 import sys
 from pathlib import Path
 from typing import Iterable
@@ -9,15 +10,18 @@ from twilio.rest import Client
 # Handle both module import and direct execution
 try:
     from .config import get_settings
+    from .scenarios import SCENARIOS
 except ImportError:
     # If running directly, add parent directory to path
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
     from src.config import get_settings
+    from src.scenarios import SCENARIOS
 
 
 def iter_scenario_ids() -> Iterable[str]:
-    """Yield scenario IDs to call through. One call per run: single conversation (no script)."""
-    yield "conversation"
+    """Yield one scenario ID per run, chosen at random for variety across calls."""
+    ids = list(SCENARIOS.keys())
+    yield random.choice(ids)
 
 
 def main() -> None:
@@ -39,7 +43,8 @@ def main() -> None:
     status_url = f"{base_url}/voice/status"
 
     for scenario_id in iter_scenario_ids():
-        print("Placing one call (conversation follows what the other side says).")
+        scenario = SCENARIOS[scenario_id]
+        print(f"Placing one call — scenario: {scenario_id} ({scenario.name})")
 
         try:
             call = client.calls.create(

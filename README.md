@@ -89,7 +89,7 @@ You must use a real Twilio number. Placeholders like `+19999999999` will not wor
 
 1. **Terminal 1** — start the server:
    ```bash
-   python -m src.server
+   python3 -m src.server
    ```
    It runs on port 8000 by default.
 
@@ -115,7 +115,7 @@ Keep both terminals open. If you restart ngrok, the URL changes — update `.env
 From the project root (the folder that has `README.md`), with the server and ngrok still running:
 
 ```bash
-python -m src.make_calls
+python3 -m src.make_calls
 ```
 
 This will call the Pretty Good AI line and run the patient scenarios. Transcripts are saved in `data/transcripts/`.
@@ -127,7 +127,7 @@ This will call the Pretty Good AI line and run the patient scenarios. Transcript
 After you have at least 10 calls, you can generate a bug report:
 
 ```bash
-python -m src.analyze_transcripts
+python3 -m src.analyze_transcripts
 ```
 
 This reads the transcripts and writes a report to `bug_report.md`. You need a Groq API key in `.env` for this to work.
@@ -138,9 +138,9 @@ This reads the transcripts and writes a report to `bug_report.md`. You need a Gr
 
 When everything is already set up:
 
-1. **Terminal 1:** `python -m src.server`
+1. **Terminal 1:** `python3 -m src.server`
 2. **Terminal 2:** `ngrok http 8000` (if the URL changed, update `PUBLIC_BASE_URL` in `.env`)
-3. **Terminal 3:** `python -m src.make_calls`
+3. **Terminal 3:** `python3 -m src.make_calls`
 
 ---
 

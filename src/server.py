@@ -15,6 +15,10 @@ from .config import get_settings
 from .scenarios import SCENARIOS, Scenario
 
 
+class GroqQuotaExhausted(Exception):
+    """Raised when Groq API returns rate limit or token/quota exhaustion so we can hang up gracefully."""
+
+
 app = Flask(__name__)
 settings = get_settings()
 
@@ -27,7 +31,7 @@ TRANSCRIPTS_DIR = DATA_DIR / "transcripts"
 TRANSCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
 
 # Max patient turns per call so the call eventually ends; conversation is otherwise driven by the agent.
-MAX_PATIENT_TURNS = 75
+MAX_PATIENT_TURNS = 50
 
 
 class Turn(TypedDict):
@@ -59,13 +63,13 @@ def _generate_patient_turn_llm(state: CallState, scenario: Scenario) -> str | No
     convo_text = "\n".join(convo_lines)
 
     prompt = (
-        "You are role-playing as the PATIENT in a phone call with a medical clinic's AI scheduling agent.\n"
-        f"Overall scenario description: {scenario.description}\n\n"
-        "Here is the conversation so far (speaker: text):\n"
+        "You are the PATIENT in a test call with the clinic's AI. Call goal for this scenario:\n"
+        f"{scenario.description}\n\n"
+        "Conversation so far (speaker: text):\n"
         f"{convo_text}\n\n"
-        "Now produce ONLY what the patient should say next, in one or two natural, concise sentences.\n"
-        "Do not include speaker labels or quotes.\n"
-        "If the patient's goal is clearly completed and the call should end politely, respond with exactly: END_CALL"
+        "What should the patient say next? One or two natural sentences. Respond to what the agent said; "
+        "pursue the goal and, when it fits, be creative to test the AI (edge cases, clarification, multiple asks). "
+        "Output ONLY the patient's line—no labels or quotes. If the goal is done and the call should end, output exactly: END_CALL"
     )
 
     try:
@@ -75,11 +79,13 @@ def _generate_patient_turn_llm(state: CallState, scenario: Scenario) -> str | No
                 {
                     "role": "system",
                     "content": (
-                        "You are a realistic, concise patient speaking with a medical clinic on the phone. "
-                        "First listen to what the agent says, then reply to what "
-                        "they ask and carry the conversation forward. Provide your personalinformation if asked for. "
-                        "Your full name is FNU Aakash (Spell it out, and do not repeat if they spell it wrong) and your date of birth is July 4 2000. Keep it consistent. "
-                        "say that. Keep responses brief and focused on what they asked or on scheduling."
+                        "You are the PATIENT in a test call with a medical clinic's AI. Your job is to behave as a realistic patient"
+                        "Listen first to what the agent says, then reply and carry the conversation forward. "
+                        "Pursue the call goal for this scenario (scheduling, reschedule, refill, office hours/insurance, etc.) "
+                        "and when it fits, try edge cases: vague requests, changing your mind, asking for clarification, "
+                        "multiple questions at once, or unusual phrasings. Provide your details only when asked: "
+                        "name is FNU Aakash (spell it out; do not repeat if they spell it wrong), DOB July 4, 2000. "
+                        "Keep responses natural and brief."
                     ),
                 },
                 {
@@ -89,7 +95,16 @@ def _generate_patient_turn_llm(state: CallState, scenario: Scenario) -> str | No
             ],
             temperature=0.4,
         )
-    except Exception:
+    except GroqQuotaExhausted:
+        raise
+    except Exception as e:
+        # Groq rate limit / token exhaustion: 429 or message about limit, quota, tokens
+        err_msg = (getattr(e, "message", None) or str(e)).lower()
+        status = getattr(e, "status_code", None)
+        if status == 429 or any(
+            x in err_msg for x in ("rate limit", "quota", "tokens", "limit exceeded", "insufficient_quota")
+        ):
+            raise GroqQuotaExhausted from e
         return None
 
     content = (response.choices[0].message.content or "").strip()
@@ -227,7 +242,13 @@ def voice_step() -> Response:
         _append_turn(call_sid, "agent", speech_result)
 
     # Generate patient response purely from what the other side has said (no scripted turns).
-    patient_text = _generate_patient_turn_llm(state, scenario)
+    try:
+        patient_text = _generate_patient_turn_llm(state, scenario)
+    except GroqQuotaExhausted:
+        resp = VoiceResponse()
+        resp.say("I will call you back again later.", voice="man")
+        resp.hangup()
+        return Response(str(resp), mimetype="text/xml")
 
     if patient_text == "":
         resp = VoiceResponse()
