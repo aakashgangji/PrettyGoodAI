@@ -158,5 +158,4 @@ When everything is already set up:
 
 - Twilio and optional Groq usage can cost money; check your usage.
 - Free ngrok URLs change when you restart ngrok. Paid ngrok can give you a fixed URL.
-# PreetyGoodAI
-# PGAI
+
